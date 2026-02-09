@@ -1,0 +1,4 @@
+# LaserCounter - Hebrew Letter Counter
+# Requirements for running the application
+
+PySide6>=6.6.0
